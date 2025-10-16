@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FORM VALIDATION</title>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    label {
+      display: block;
+      margin-bottom: 10px;
+    }
+    input {
+      padding: 6px;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Presidency Login form</h2>
+  <form id="myForm">
+    <label>Username:
+      <input type="text" id="username" name="Username" required>
+    </label>
+
+    <label>College ID:
+      <input type="text" id="collegeID" name="collegeID" required>
+    </label>
+
+    <label>Phone Number:
+      <input type="tel" id="phone" name="phone" required>
+    </label>
+
+    <label>College Name:
+      <input type="search" id="collegeName" name="collegeName" required>
+    </label>
+
+    <input type="submit" value="Submit">
+  </form>
+
+  <script>
+    document.getElementById("myForm").addEventListener("submit", function(e) {
+      const user = document.getElementById("username").value.trim();
+      const collegeID = document.getElementById("collegeID").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const collegeName = document.getElementById("collegeName").value.trim();
+
+      if (user.length < 3) {
+        alert("Username must be at least 3 characters long.");
+        e.preventDefault();
+      }
+      else if (collegeID.length < 2) {
+        alert("College ID must be at least 2 characters.");
+        e.preventDefault();
+      }
+     else if (phone.length !== 10 || isNaN(phone)) {
+  alert("Phone number must be exactly 10 digits.");
+  e.preventDefault();
+
+      }
+      else if (collegeName === "") {
+        alert("College name is required.");
+        e.preventDefault();
+      }
+    });
+  </script>
+
+</body>
+</html>

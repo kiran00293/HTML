@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Video Player — Elephants Dream</title>
+</head>
+<body>
+
+  <h2>🎬 Simple Video Player — Elephants Dream</h2>
+
+  <div>
+    <button onclick="playPause()">Play/Pause</button>
+    <button onclick="makeBig()">Big</button>
+    <button onclick="makeSmall()">Small</button>
+    <button onclick="makeNormal()">Normal</button>
+  </div>
+
+  <video id="video1" width="420" controls>
+    <source src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" type="video/mp4">
+    Your browser does not support HTML video.
+  </video>
+
+  <p>
+    Video courtesy of Blender Foundation **Elephants Dream**.
+  </p>
+
+  <script>
+    var myVideo = document.getElementById("video1");
+
+    function playPause() {
+      if (myVideo.paused) {
+        myVideo.play();
+      } else {
+        myVideo.pause();
+      }
+    }
+
+    function makeBig() {
+      myVideo.width = 560;
+    }
+
+    function makeSmall() {
+      myVideo.width = 320;
+    }
+
+    function makeNormal() {
+      myVideo.width = 420;
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Validation</title>
+</head>
+<body>
+  <h2 style="text-align: center;">Form</h2>
+  <form style="text-align: center;">
+   
+    <label for="name">Name:</label>
+    <input type="text" name="name" id="name" required placeholder="Enter you name">
+    <br><br>
+
+    <label for="Email">Email:</label>
+      <input type="email" name="email" id="Email" required placeholder="mail ID">
+    <br><br>
+
+    <label for="password">Password:</label>
+      <input type="password" name="password" id="password"  required minlength="6" id="password" >
+    <br><br>
+
+    <label for="number">Phone:</label>
+      <input type="tel" name="phone" pattern="[0-9]{10}" id="number" required placeholder="number">
+    <br><br>
+
+    <label for="age">Age:</label>
+      <input type="number" name="age" min="10" max="60" id="age" required placeholder="Enter the number">
+    <br><br>
+
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
